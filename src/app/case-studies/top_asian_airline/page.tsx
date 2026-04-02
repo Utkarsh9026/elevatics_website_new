@@ -17,7 +17,8 @@ export default function TopAsianAirlinePage() {
       </div>
 
       {/* The Problem It Solves */}
-      <TopAsianAirlineProblem />    
+     <div className="max-w-4xl mx-auto w-full">
+       <TopAsianAirlineProblem />    
 
       {/* The Process */}
       <TopAsianAirlineProcess />
@@ -27,6 +28,7 @@ export default function TopAsianAirlinePage() {
 
       {/* ROI Table */}
       <TopAsianMetricsTable />
+     </div>
 
        {/* CTA Section */}
       <section className="w-full bg-black py-24 md:py-32 mt-25">

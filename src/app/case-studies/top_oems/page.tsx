@@ -18,6 +18,7 @@ export default function TopOemPage() {
       </div>
 
       {/* The Problem It Solves */}
+      <div className="max-w-4xl mx-auto w-full">
       <TopOemProblem />
 
       {/* How It Solves the Problem */}
@@ -28,6 +29,7 @@ export default function TopOemPage() {
 
       {/* Why Choose Elevatics AI */}
       {/* <TopOemWhyElevatics /> */}
+      </div>
 
       {/* CTA Section */}
       <section className="w-full bg-black py-24 md:py-32 mt-10">

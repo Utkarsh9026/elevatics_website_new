@@ -18,7 +18,8 @@ export default function LegalIndustriesPage() {
         </div>
       </div>
     
-      <LegalProblems />
+     <div className="max-w-4xl mx-auto w-full">
+       <LegalProblems />
 
       <LegalProcess />
 
@@ -27,6 +28,7 @@ export default function LegalIndustriesPage() {
       <LegalMetricsTable />
 
       <LegalHighlights />
+     </div>
 
        {/* CTA Section */}
       <section className="w-full bg-black py-24 md:py-32 mt-25">

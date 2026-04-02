@@ -16,13 +16,15 @@ export default function RVControlsSystem() {
         </div>
       </div>
 
-      <RVProblem />
+     <div className="max-w-4xl mx-auto w-full">
+       <RVProblem />
 
       <RVSolution />
 
       <RVExperienceFlow />
 
       <RVKeyHighlights />
+     </div>
 
       {/* CTA Section */}
       <section className="w-full bg-black py-24 md:py-32 mt-10">
