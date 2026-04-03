@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Header from "@/src/landing/components/Header";
 import LegalIndustriesHero from "./components/LegalIndustriesHero";
 import NewFooter from "@/src/landing/components/NewFooter";
@@ -7,6 +8,29 @@ import LegalGoalAchieved from "./components/LegalGoalAchieved";
 import TopAsianMetricsTable from "../top_asian_airline/components/TopAsianMetricsTable";
 import LegalHighlights from "./components/LegalHighlights";
 import LegalMetricsTable from "./components/LegalMetricsTable";
+
+export const metadata: Metadata = {
+  title: "Labour Law Compliance Platform | Legal AI Automation Case Study | Elevatics AI",
+  description:
+    "See how Elevatics AI built a labour law compliance platform to automate tracking, reporting, and regulatory management for enterprise compliance operations.",
+  keywords:
+    "labour law compliance software, compliance automation platform, legal AI tools, regulatory compliance automation, enterprise compliance AI, compliance management system",
+  robots: "index, follow",
+  alternates: {
+    canonical: "https://elevstics-website.vercel.app/categories/compliance-platform",
+  },
+  openGraph: {
+    title: "Labour Law Compliance Platform | Elevatics AI",
+    description: "AI-powered compliance automation and regulatory management system.",
+    type: "article",
+    url: "https://elevstics-website.vercel.app/categories/compliance-platform",
+    images: [
+      {
+        url: "https://elevstics-website.vercel.app/og-image.jpg",
+      },
+    ],
+  },
+};
 
 export default function LegalIndustriesPage() {
   return (

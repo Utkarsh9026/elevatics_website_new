@@ -10,23 +10,23 @@ const inter = Inter({
 
 
 export const metadata: Metadata = {
-  title: "Elevatics AI | AI Agent Platform for Enterprise Automation",
+  title: "Elevatics AI | Enterprise AI Automation Platform for Workflows, Agents & Intelligence",
   description:
-    "Build and deploy AI agents across your business with Elevatics AI — a unified enterprise AI platform for automation, analytics, workflows, and mobility solutions.",
+    "Automate workflows, eliminate manual tasks, and build intelligent systems with Elevatics AI — a unified enterprise AI platform for automation, analytics, AI agents, and business operations.",
   keywords:
-    "AI agent platform, enterprise AI platform, AI automation tools, AI workflow automation, AI tools for business",
+    "AI automation platform, enterprise AI platform, AI workflow automation, AI agents for business, business automation tools, intelligent automation platform, process automation AI, AI SaaS platform, digital transformation AI, automation tools for enterprises",
   robots: "index, follow",
   alternates: {
-    canonical: "https://yourdomain.com/",
+    canonical: "https://elevstics-website.vercel.app/",
   },
   openGraph: {
-    title: "Elevatics AI — AI Agent Platform",
-    description: "Unified AI platform for enterprise automation and mobility.",
+    title: "Elevatics AI | Enterprise AI Automation Platform",
+    description: "Unified AI platform for workflow automation, AI agents, and intelligent systems.",
     type: "website",
-    url: "https://yourdomain.com/",
+    url: "https://elevstics-website.vercel.app/",
     images: [
       {
-        url: "https://yourdomain.com/og-image.jpg",
+        url: "https://elevstics-website.vercel.app/og-image.jpg",
       },
     ],
   },

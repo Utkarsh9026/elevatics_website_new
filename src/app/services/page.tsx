@@ -3,13 +3,25 @@ import ClientPage from './ClientPage'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: "AI Implementation & Automation Services | Elevatics AI",
+  title: "AI Automation Services | Workflow Automation, AI Consulting & Enterprise Solutions",
   description:
-    "Enterprise AI services for automation, workflow optimisation, and intelligent systems integration.",
-  keywords: "AI implementation services, enterprise AI services, AI consulting, AI automation services",
+    "Elevatics AI offers AI automation services including workflow automation, AI consulting, system integration, and enterprise AI deployment for business efficiency.",
+  keywords:
+    "AI automation services, AI consulting services, enterprise automation solutions, workflow automation services, AI integration services, business process automation",
   robots: "index, follow",
   alternates: {
-    canonical: "https://yourdomain.com/services",
+    canonical: "https://elevstics-website.vercel.app/services",
+  },
+  openGraph: {
+    title: "AI Automation Services | Elevatics AI",
+    description: "Enterprise AI services for workflow automation and system integration.",
+    type: "website",
+    url: "https://elevstics-website.vercel.app/services",
+    images: [
+      {
+        url: "https://elevstics-website.vercel.app/og-image.jpg",
+      },
+    ],
   },
 }
 

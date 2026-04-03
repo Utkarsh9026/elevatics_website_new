@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Header from "@/src/landing/components/Header";
 import NewFooter from "@/src/landing/components/NewFooter";
 import RVHero from "./components/RVHero";
@@ -5,6 +6,29 @@ import RVProblem from "./components/RVProblem";
 import RVSolution from "./components/RVSolution";
 import RVExperienceFlow from "./components/RVExperienceFlow";
 import RVKeyHighlights from "./components/RVKeyHighlights";
+
+export const metadata: Metadata = {
+  title: "Smart RV Control System | HMI & Web Platform Case Study | Elevatics AI",
+  description:
+    "Explore how Elevatics AI developed a smart RV control system with HMI dashboard and web platform for seamless control, automation, and enhanced user experience.",
+  keywords:
+    "RV control system, smart RV automation, HMI dashboard system, IoT vehicle control, smart vehicle interface, RV automation platform, IoT dashboard case study",
+  robots: "index, follow",
+  alternates: {
+    canonical: "https://elevstics-website.vercel.app/categories/rv-control-system",
+  },
+  openGraph: {
+    title: "Smart RV Control System | Elevatics AI",
+    description: "HMI dashboard and web platform for smart RV automation.",
+    type: "article",
+    url: "https://elevstics-website.vercel.app/categories/rv-control-system",
+    images: [
+      {
+        url: "https://elevstics-website.vercel.app/og-image.jpg",
+      },
+    ],
+  },
+};
 
 export default function RVControlsSystem() {
   return (

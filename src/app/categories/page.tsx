@@ -1,8 +1,32 @@
+import type { Metadata } from "next";
 import Header from "@/src/landing/components/Header";
 import NewContact from "@/src/landing/components/NewContact";
 import NewFooter from "@/src/landing/components/NewFooter";
 import CategoriesHero from "./components/CategoriesHero";
 import CategoriesGrid from "./components/CategoriesGrid";
+
+export const metadata: Metadata = {
+  title: "AI Case Studies | Enterprise AI Automation Success Stories | Elevatics AI",
+  description:
+    "Explore real-world case studies by Elevatics AI across automotive, aviation, compliance, and smart systems. See how AI automation improves efficiency and eliminates manual workflows.",
+  keywords:
+    "AI case studies, AI automation case studies, enterprise AI success stories, workflow automation examples, AI implementation case studies, AI transformation examples, business automation success stories",
+  robots: "index, follow",
+  alternates: {
+    canonical: "https://elevstics-website.vercel.app/categories",
+  },
+  openGraph: {
+    title: "AI Case Studies | Elevatics AI",
+    description: "Real-world AI automation success stories across industries.",
+    type: "website",
+    url: "https://elevstics-website.vercel.app/categories",
+    images: [
+      {
+        url: "https://elevstics-website.vercel.app/og-image.jpg",
+      },
+    ],
+  },
+};
 
 export default function CategoriesPage() {
   return (
